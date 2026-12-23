@@ -31,11 +31,11 @@
   ];
 
   /* transport:start (build.py swaps this block in prototype.html) */
-  // The one setting to change after deploying the api/ folder. Until then the section stays hidden.
-  const ENDPOINT = 'https://YOUR-PROJECT.vercel.app/api/ask';
+  // The one setting to change after deploying the Worker. Until then the section stays hidden.
+  const ENDPOINT = 'https://ask-grace.YOUR-NAME.workers.dev';
 
   const transport = {
-    ready: !ENDPOINT.includes('YOUR-PROJECT'),
+    ready: !ENDPOINT.includes('YOUR-NAME'),
     available: Promise.resolve(true),
     // Resolves with the whole answer. Calls onText with the whole answer so far.
     async send(messages, { onText, signal }) {
